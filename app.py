@@ -12,6 +12,8 @@ from pathlib import Path
 sys.path.append(str(Path(__file__).resolve().parent))
 try:
     from dashboard_core import load_vae_model, generate_samples, interpolate_digits, get_training_history, get_latent_vector
+import utils.transport
+import utils.session
 except ImportError:
     st.error("VAE Dashboard artifacts could not be imported.")
 
